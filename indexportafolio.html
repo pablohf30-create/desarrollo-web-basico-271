@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Portafolio de Evidencias</title>
+
+    <style>
+        /* ESTILOS GENERALES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f2f5;
+            color: #333;
+        }
+
+        /* ENCABEZADO */
+        header {
+            background: linear-gradient(135deg, #283c86, #45a247);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        header h1 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        header h2 {
+            font-size: 22px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        /* CONTENEDOR PRINCIPAL */
+        .contenedor {
+            display: flex;
+            align-items: stretch;
+            min-height: 80vh;
+        }
+
+        /* INDICE LATERAL IZQUIERDO */
+        .indice {
+            width: 240px;
+            flex-shrink: 0;
+            background: #283c86;
+            padding: 25px 15px;
+        }
+
+        .indice h2 {
+            color: white;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .indice a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px;
+            margin-bottom: 12px;
+            background: #3e57a5;
+            border-radius: 6px;
+            transition: 0.3s;
+        }
+
+        .indice a:hover {
+            background: #45a247;
+            padding-left: 25px;
+        }
+
+        /* CONTENIDO DERECHO */
+        main {
+            flex: 1;
+            min-width: 0;
+            padding: 30px;
+        }
+
+        /* PERFIL Y CONCLUSION */
+        .perfil,
+        .conclusion {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+            line-height: 1.7;
+        }
+
+        .perfil h2,
+        .conclusion h2 {
+            color: #283c86;
+            margin-bottom: 15px;
+        }
+
+        .perfil h3 {
+            color: #45a247;
+            margin: 15px 0 5px;
+        }
+
+        .conclusion p + p {
+            margin-top: 10px;
+        }
+
+        /* SECCIONES DE PARCIALES */
+        .parcial {
+            margin-bottom: 45px;
+            scroll-margin-top: 20px;
+        }
+
+        .parcial h2 {
+            color: #283c86;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+
+        .subtitulo {
+            color: #666;
+            margin-bottom: 20px;
+        }
+
+        /* TARJETAS DE EVIDENCIAS */
+        .trabajos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .tarjeta {
+            background: white;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px #ccc;
+            transition: 0.3s;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 7px 15px #aaa;
+        }
+
+        /* IMAGEN SIMBOLICA (ENLACE) */
+        .imagen {
+            background: #e8edf7;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 55px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            text-decoration: none;
+        }
+
+        .fecha {
+            color: #45a247;
+            font-size: 13px;
+            margin-bottom: 10px;
+        }
+
+        .tarjeta h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        .tarjeta h3 a {
+            color: #283c86;
+            text-decoration: none;
+        }
+
+        .tarjeta h3 a:hover {
+            color: #45a247;
+            text-decoration: underline;
+        }
+
+        /* DESCRIPCION (maximo dos renglones) */
+        .descripcion {
+            font-size: 14px;
+            line-height: 1.5;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+
+        /* PIE DE PAGINA */
+        footer {
+            background: #283c86;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            line-height: 1.8;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 700px) {
+
+            header h1 {
+                font-size: 27px;
+            }
+
+            .contenedor {
+                flex-direction: column;
+            }
+
+            .indice {
+                width: 100%;
+            }
+
+            .indice h2 {
+                margin-bottom: 15px;
+            }
+
+            .indice a {
+                margin-bottom: 8px;
+                padding: 12px;
+            }
+
+            main {
+                padding: 20px;
+            }
+
+            .trabajos {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header id="inicio">
+
+        <h1>Portafolio de Evidencias</h1>
+
+        <h2>Desarrollo Web Básico</h2>
+
+        <p>Alumno: JUAN PABLO HERNANDEZ FRANCO</p>
+
+    </header>
+
+    <div class="contenedor">
+
+        <!-- INDICE IZQUIERDO -->
+        <aside class="indice">
+
+            <h2>ÍNDICE</h2>
+
+            <a href="#inicio">🏠 Inicio</a>
+            <a href="#parcial1">📘 Parcial 1</a>
+            <a href="#parcial2">📗 Parcial 2</a>
+            <a href="#parcial3">📙 Parcial 3</a>
+            <a href="#conclusion">📝 Conclusión</a>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main>
+
+            <!-- PERFIL -->
+            <section class="perfil">
+
+                <h2>Sobre mí</h2>
+
+                <p>
+                    Soy estudiante de ingeniería en sistemas. Este año cursé
+                    la materia de Desarrollo Web Básico, en la cual he
+                    aprendido a crear páginas utilizando HTML, CSS y
+                    JavaScript.
+                </p>
+
+                <h3>Objetivo del portafolio</h3>
+
+                <p>
+                    Este portafolio tiene como propósito recopilar
+                    y presentar los trabajos, prácticas y proyectos
+                    realizados durante el cuatrimestre, mostrando
+                    mi progreso y los conocimientos adquiridos.
+                </p>
+
+            </section>
+
+           
+            <!-- PRIMER PARCIAL -->
+            <section class="parcial" id="parcial1">
+
+                <h2>Primer Parcial</h2>
+
+                <p class="subtitulo">Fundamentos de HTML y CSS</p>
+
+                <div class="trabajos">
+
+                    <!-- Práctica 1 -->
+                    <article class="tarjeta">
+                        <a class="imagen" href="practica1.html" target="_blank">🌐</a>
+                        <p class="fecha">Fecha: 17/09/2026</p>
+                        <h3><a href="practica1.html">Práctica 1: HTML Inicio</a></h3>
+                        <p class="descripcion">
+                            Introducción a HTML y estructura básica de una página web.
+                        </p>
+                    </article>
+
+                    <!-- Práctica 2 -->
+                    <article class="tarjeta">
+                        <a class="imagen" href="practica2.html" target="_blank">🎨</a>
+                        <p class="fecha">Fecha: 25/09/2026</p>
+                        <h3><a href="practica2.html">Práctica 2: CSS</a></h3>
+                        <p class="descripcion">
+                            Aplicación de estilos, colores, fuentes y formatos mediante CSS.
+                        </p>
+                    </article>
+
+                    <!-- Práctica 3 -->
+                    <article class="tarjeta">
+                        <a class="imagen" href="practica3.html" target="_blank">🖼️</a>
+                        <p class="fecha">Fecha: 01/10/2026</p>
+                        <h3><a href="practica3.html">Práctica 3: Imágenes y responsive</a></h3>
+                        <p class="descripcion">
+                            Uso de imágenes y adaptación de páginas a diferentes pantallas.
+                        </p>
+                    </article>
+
+                    <!-- Práctica 4 (PDF) -->
+                    <article class="tarjeta">
+                        <a class="imagen" href="practica4_tarjetas_reversibles.pdf" target="_blank">💻</a>
+                        <p class="fecha">Fecha: 05/10/2026</p>
+                        <h3><a href="practica4_tarjetas_reversibles.pdf">Práctica 4: CSS avanzado</a></h3>
+                        <p class="descripcion">
+                            Aplicación de propiedades avanzadas para mejorar el diseño web.
+                        </p>
+                    </article>
+
+                    
+                    <article class="tarjeta">
+                        <a class="imagen" href="proyecto limpieza yseguridad.html" target="_blank">📁</a>
+                        <p class="fecha">Fecha: 13/10/2026</p>
+                        <h3><a href="proyecto limpieza y seguridad.html" target="_blank">Proyecto del primer parcial</a></h3>
+                        <p class="descripcion">
+                            Proyecto integrador con los conocimientos de HTML y CSS.
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- SEGUNDO PARCIAL -->
+            <section class="parcial" id="parcial2">
+
+                <h2>Segundo Parcial</h2>
+
+                <p class="subtitulo">Diseño y personalización web</p>
+
+                <div class="trabajos">
+
+                    
+                    <article class="tarjeta">
+                        <a class="imagen" href="cambio de color.html" target="_blank">🌈</a>
+                        <p class="fecha">Fecha: 01/11/2026</p>
+                        <h3><a href="cambio de color.html">Práctica 1: Cambio de colores</a></h3>
+                        <p class="descripcion">
+                            Modificación de colores y estilos para personalizar una página web.
+                        </p>
+                    </article>
+
+
+                    <article class="tarjeta">
+                        <a class="imagen" href="cambio de atributos.html" target="_blank">🌈</a>
+                        <p class="fecha">Fecha: 10/11/2026</p>
+                        <h3><a href="cambio de atributos.html">Práctica 2: Cambio de atributos</a></h3>
+                        <p class="descripcion">
+                            Modificación de colores y estilos para personalizar una página web.
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <a class="imagen" href="limpieza_cotizacion.html" target="_blank">🚀</a>
+                        <p class="fecha">Fecha: 11/11/2026</p>
+                        <h3><a href="limpieza_cotizacion.html">Proyecto del segundo parcial</a></h3>
+                        <p class="descripcion">
+                            Desarrollo del proyecto integrando los conocimientos del segundo parcial.
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- TERCER PARCIAL -->
+            <section class="parcial" id="parcial3">
+
+                <h2>Tercer Parcial</h2>
+
+                <p class="subtitulo">Programación con JavaScript</p>
+
+                <div class="trabajos">
+
+                    <!-- Calculadora -->
+                    <article class="tarjeta">
+                        <a class="imagen" href="calculadora.html" target="_blank">🧮</a>
+                        <p class="fecha">Fecha: 21/11/2026</p>
+                        <h3><a href="calculadora.html">Calculadora básica</a></h3>
+                        <p class="descripcion">
+                            Calculadora que realiza suma, resta, multiplicación y división.
+                        </p>
+                    </article>
+
+
+<article class="tarjeta">
+                        <a class="imagen" href="articulos.html" target="_blank">🧮</a>
+                        <p class="fecha">Fecha: 27/11/2026</p>
+                        <h3><a href="articulos.html">pagina básica con promt deficiente </a></h3>
+                        <p class="descripcion">
+                            en este trabajo utilizamos la IA CHATGPT  para crear una pagina con un promt muy deficiente 
+                            le pedimos una pagina de venta de productos sin especificasiones promt
+                            (has una pagina web de poductos con javascrip ) .
+                        </p>
+                    </article>
+
+                    <article class="tarjeta">
+                        <a class="imagen" href="ropa.html" target="_blank">🧮</a>
+                        <p class="fecha">Fecha: 27/11/2026</p>
+                        <h3><a href="ropa.html">tienda de ropa</a></h3>
+                        <p class="descripcion">
+                    en este trabajo utilizamos  la IA CHATGPT para crear una tienda de ropa con un promt
+                    mas estructurado promt(Utiliza únicamente HTML, CSS y JavaScript puro, sin frameworks ni librerías,
+                    Mostrar los cuatro productos con su nombre y precio, Al hacer clic, mostrar el importe total de los cuatro productos,
+                    El resultado debe mostrarse  un elemento HTML identificado mediante id. Restricciones: No utilizar arrow functions.
+                    Utilizar variables, arreglos, objetos y funciones sencillas,No utilizar código que todavía no pueda comprender un estudiante principiante.
+
+
+                        </p>
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- CONCLUSION -->
+            <section class="conclusion" id="conclusion">
+
+                <h2>Conclusión del portafolio</h2>
+
+                <p>
+            fue un trabajo arduo con desafios pero sobre todo muchos 
+            aprendizajes sobre el desarrollo  web basico me quedo muy satisfecho 
+            con los conocimientos adquiridos a lo largo de este cuatrimestre. 
+                </p>
+            AGRADEZCO A LA MAESTRA MA.DE LOS ANGELES CERVANTES LEDESMA 
+            POR LOS CONOCIMIENTOS BRINDADOS POR SU PACIENCIA Y DE MANERA 
+            MUY PERSONAL INCULCARME EL GUSTO POR ESTA CARRERA DE INGENIERIA 
+            CUANDO APENAS IBA EMPEZANDO Y QUERIA RENDIRME Y DEJARLA GRACIAS  
+                <p>
+            
+                </p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- PIE DE PAGINA -->
+    <footer>
+
+        <p>Portafolio de Evidencias | Desarrollo Web Básico</p>
+
+        <p>© 2026 Todos los derechos reservados</p>
+
+    </footer>
+
+</body>
+
+</html>
