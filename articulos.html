@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda Tecnológica</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+nav {
+    background: #1e293b;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+main {
+    padding: 25px;
+}
+
+h2 {
+    text-align: center;
+    color: #2563eb;
+}
+
+.productos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+article {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #0002;
+}
+
+article img {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#carrito {
+    background: white;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+#lista {
+    padding-left: 20px;
+}
+
+#lista li {
+    margin: 12px 0;
+}
+
+.eliminar {
+    background: #dc2626;
+    margin-left: 10px;
+}
+
+footer {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>TechStore</h1>
+    <p>Tu tienda de artículos tecnológicos</p>
+</header>
+
+<nav>
+    <a href="#productos">Productos</a>
+    <a href="#carrito">Carrito</a>
+</nav>
+
+<main>
+
+<h2 id="productos">Nuestros productos</h2>
+
+<section class="productos">
+
+    <article>
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="Audífonos">
+        <h3>Audífonos Bluetooth</h3>
+        <p>Precio: $850</p>
+        <button onclick="agregar('Audífonos Bluetooth',850)">
+            Agregar al carrito
+        </button>
+    </article>
+
+    <article>
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400" alt="Reloj inteligente">
+        <h3>Smartwatch</h3>
+        <p>Precio: $1,200</p>
+        <button onclick="agregar('Smartwatch',1200)">
+            Agregar al carrito
+        </button>
+    </article>
+
+    <article>
+        <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=400" alt="Mouse">
+        <h3>Mouse inalámbrico</h3>
+        <p>Precio: $350</p>
+        <button onclick="agregar('Mouse inalámbrico',350)">
+            Agregar al carrito
+        </button>
+    </article>
+
+    <article>
+        <img src="https://images.unsplash.com/photo-1541807084-5c52b6b3adef?w=400" alt="Laptop">
+        <h3>Laptop</h3>
+        <p>Precio: $12,500</p>
+        <button onclick="agregar('Laptop',12500)">
+            Agregar al carrito
+        </button>
+    </article>
+
+</section>
+
+<section id="carrito">
+
+    <h2>Carrito de compras</h2>
+
+    <ul id="lista">
+        <li>Tu carrito está vacío</li>
+    </ul>
+
+    <h3>Total: $<span id="total">0</span></h3>
+
+    <button onclick="comprar()">Finalizar compra</button>
+
+</section>
+
+</main>
+
+<footer>
+    <p>TechStore | Artículos tecnológicos</p>
+    <p>Asistido por IA</p>
+</footer>
+
+<script>
+let carrito = [];
+let total = 0;
+
+function agregar(nombre, precio) {
+    carrito.push({
+        nombre: nombre,
+        precio: precio
+    });
+
+    mostrarCarrito();
+}
+
+function mostrarCarrito() {
+    let lista = document.getElementById("lista");
+
+    lista.innerHTML = "";
+    total = 0;
+
+    carrito.forEach(function(producto, indice) {
+        total += producto.precio;
+
+        let elemento = document.createElement("li");
+
+        elemento.innerHTML =
+            producto.nombre + " - $" + producto.precio +
+            ' <button class="eliminar" onclick="eliminar(' + indice + ')">Eliminar</button>';
+
+        lista.appendChild(elemento);
+    });
+
+    if (carrito.length === 0) {
+        lista.innerHTML = "<li>Tu carrito está vacío</li>";
+    }
+
+    document.getElementById("total").textContent = total;
+}
+
+function eliminar(indice) {
+    carrito.splice(indice, 1);
+    mostrarCarrito();
+}
+
+function comprar() {
+    if (carrito.length === 0) {
+        alert("Agrega productos antes de comprar.");
+    } else {
+        alert("¡Gracias por tu compra! Total: $" + total);
+        carrito = [];
+        mostrarCarrito();
+    }
+}
+</script>
+
+</body>
+</html>

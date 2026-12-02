@@ -1,0 +1,1167 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BrillaSeguro | Limpieza y Seguridad para Oficinas y Negocios en Querétaro</title>
+  <meta name="description" content="BrillaSeguro ofrece limpieza profesional, vigilancia, monitoreo con cámaras y alarmas para oficinas y negocios en Querétaro. Cotiza sin compromiso.">
+  <meta name="keywords" content="limpieza de oficinas, seguridad empresarial, vigilancia, guardias, cámaras CCTV, desinfección, Querétaro">
+  <meta name="author" content="BrillaSeguro">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#667eea">
+  <link rel="canonical" href="https://www.brillaseguro.example/">
+
+  <!-- Open Graph para redes sociales -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BrillaSeguro | Limpieza y Seguridad Empresarial">
+  <meta property="og:description" content="Espacios limpios y negocios protegidos, todos los días del año.">
+  <meta property="og:locale" content="es_MX">
+
+  <!-- Estilos integrados en este mismo archivo -->
+  <style>
+/* BrillaSeguro — estilos visuales únicamente. No modifica el HTML ni su contenido. */
+:root {
+  --azul: #0b3b5c;
+  --turquesa: #0e7490;
+  --verde: #16a34a;
+  --morado: #667eea;
+  --rosa: #f45b83;
+  --texto: #263445;
+  --suave: #f4f7fb;
+  --blanco: #ffffff;
+  --sombra: 0 18px 45px rgba(25, 35, 75, .16);
+  --radio: 22px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+body {
+  margin: 0;
+  color: var(--texto);
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.65;
+  background: linear-gradient(135deg, #f5f7ff 0%, #eef8fb 48%, #f9f2ff 100%);
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--turquesa); text-decoration: none; transition: color .2s ease, background .2s ease, transform .2s ease; }
+a:hover { color: var(--azul); }
+button, a { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid #fbbf24; outline-offset: 4px; }
+
+.saltar {
+  position: absolute; left: 12px; top: -60px; z-index: 1000;
+  padding: 10px 16px; color: #fff; background: var(--azul); border-radius: 10px;
+}
+.saltar:focus { top: 12px; }
+
+.encabezado {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  padding: 16px clamp(20px, 5vw, 76px);
+  color: #fff; background: rgba(11, 59, 92, .96);
+  box-shadow: 0 8px 28px rgba(11, 59, 92, .18);
+  backdrop-filter: blur(12px);
+}
+.logo { color: #fff; font-size: clamp(1.5rem, 2.5vw, 2rem); font-weight: 850; letter-spacing: -.7px; white-space: nowrap; }
+.logo span { color: #65e6dc; }
+.menu ul, .pie nav ul { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.menu a { display: inline-block; padding: 9px 12px; color: #f3f8ff; font-size: .92rem; font-weight: 650; border-radius: 10px; }
+.menu a:hover { color: #fff; background: rgba(255,255,255,.13); }
+.menu a.cta { padding: 10px 17px; color: #083b55; background: #65e6dc; }
+.menu a.cta:hover { background: #fff; transform: translateY(-2px); }
+
+main > section { padding: clamp(58px, 7vw, 100px) clamp(20px, 7vw, 110px); }
+.heroe {
+  display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(280px, .9fr);
+  align-items: center; gap: clamp(30px, 6vw, 80px);
+  min-height: 510px; color: #fff;
+  background: linear-gradient(125deg, #0b3b5c 0%, #0e7490 58%, #667eea 100%);
+}
+.heroe h1 { max-width: 780px; margin: 0 0 22px; font-size: clamp(2.3rem, 5vw, 4.3rem); line-height: 1.08; letter-spacing: -1.8px; }
+.heroe article > p { max-width: 680px; color: #e8f6ff; font-size: clamp(1.05rem, 1.5vw, 1.25rem); }
+.heroe figure { margin: 0; padding: 14px; border: 1px solid rgba(255,255,255,.3); border-radius: 28px; background: rgba(255,255,255,.12); box-shadow: 0 24px 60px rgba(0,0,0,.2); }
+.heroe figure img { width: 100%; border-radius: 18px; }
+.boton {
+  display: inline-flex; justify-content: center; align-items: center; gap: 8px;
+  margin: 10px 9px 0 0; padding: 12px 21px; border: 0; border-radius: 999px;
+  color: #fff; background: linear-gradient(135deg, #0e7490, #16a3a3);
+  font-weight: 750; box-shadow: 0 8px 20px rgba(14,116,144,.2);
+}
+.boton:hover { color: #fff; transform: translateY(-3px); box-shadow: 0 12px 26px rgba(14,116,144,.3); }
+.boton.secundario { color: #fff; border: 1px solid rgba(255,255,255,.65); background: transparent; box-shadow: none; }
+.boton.secundario:hover { background: rgba(255,255,255,.15); }
+
+.cifras { padding: 0 clamp(20px, 7vw, 110px) 35px; background: #fff; }
+.cifras ul { position: relative; top: -28px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; padding: 25px; margin: 0; list-style: none; border-radius: var(--radio); background: #fff; box-shadow: var(--sombra); }
+.cifras li { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 8px; }
+.cifras strong { color: var(--turquesa); font-size: clamp(1.7rem, 3vw, 2.6rem); line-height: 1.2; }
+.cifras span { color: #617184; font-size: .95rem; font-weight: 600; }
+
+.titulo-seccion { max-width: 850px; margin: 0 auto 42px; text-align: center; }
+.titulo-seccion::before { content: attr(data-etiqueta); display: inline-block; margin-bottom: 10px; padding: 5px 14px; color: #0e7490; background: #dff7f5; border-radius: 999px; font-size: .78rem; font-weight: 800; letter-spacing: 1.2px; text-transform: uppercase; }
+.titulo-seccion h2 { margin: 0 0 12px; color: var(--azul); font-size: clamp(2rem, 3.7vw, 3.1rem); line-height: 1.15; letter-spacing: -.8px; }
+.titulo-seccion p { margin: 0; color: #637286; font-size: 1.08rem; }
+
+.nosotros, .servicios, .galeria, .proceso, .horarios, .testimonios, .enlaces, .contacto { scroll-margin-top: 82px; }
+.nosotros { background: #fff; }
+.servicios { background: linear-gradient(140deg, #f2f7ff, #edfaff); }
+.galeria { background: #fff; }
+.proceso { background: linear-gradient(135deg, #f2f4ff, #effbfa); }
+.horarios { background: #fff; }
+.testimonios { background: linear-gradient(140deg, #f8f3ff, #f1f7ff); }
+.enlaces { background: #fff; }
+.contacto { background: linear-gradient(125deg, #0b3b5c, #0e7490); }
+.contacto .titulo-seccion h2 { color: #fff; }
+.contacto .titulo-seccion p { color: #e1f4fb; }
+
+/* Tarjetas reversibles: estilo degradado inspirado en la imagen de referencia */
+.nosotros, .servicios, .galeria, .testimonios, .enlaces { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; align-items: stretch; }
+.nosotros > .titulo-seccion, .servicios > .titulo-seccion, .galeria > .titulo-seccion,
+.testimonios > .titulo-seccion, .enlaces > .titulo-seccion { grid-column: 1 / -1; width: 100%; }
+.giro {
+  position: relative; min-height: 310px; perspective: 1200px;
+  border-radius: var(--radio); color: #fff; isolation: isolate;
+}
+.giro .frente, .giro .dorso {
+  position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 28px; overflow: hidden; text-align: center; border-radius: var(--radio);
+  backface-visibility: hidden; -webkit-backface-visibility: hidden;
+  transition: transform .7s cubic-bezier(.2,.75,.25,1), opacity .35s ease;
+  box-shadow: 0 18px 38px rgba(30, 40, 90, .18);
+}
+.giro .frente { transform: rotateY(0deg); }
+.giro .dorso { align-items: flex-start; text-align: left; overflow-y: auto; transform: rotateY(180deg); background: linear-gradient(145deg, #173f63, #0e7490); }
+.giro:hover .frente, .giro:focus .frente, .giro:focus-within .frente { transform: rotateY(-180deg); }
+.giro:hover .dorso, .giro:focus .dorso, .giro:focus-within .dorso { transform: rotateY(0deg); }
+.giro .frente h3 { margin: 13px 0 5px; font-size: clamp(1.2rem, 1.8vw, 1.65rem); line-height: 1.25; color: #fff; }
+.giro .frente p, .giro .dorso p { color: rgba(255,255,255,.95); }
+.giro .dorso p { margin: 0 0 13px; }
+.giro .dorso ul { width: 100%; padding-left: 22px; margin: 8px 0 16px; }
+.giro .dorso li { margin: 5px 0; }
+.giro .icono { font-size: 3.3rem; line-height: 1.2; filter: drop-shadow(0 5px 7px rgba(0,0,0,.12)); }
+.giro .rol { margin: 5px 0 0; font-weight: 700; letter-spacing: .35px; }
+.tono1 .frente { background: linear-gradient(145deg, #667eea, #764ba2); }
+.tono2 .frente { background: linear-gradient(145deg, #e879e8, #f6537c); }
+.tono3 .frente { background: linear-gradient(145deg, #38bdf8, #06d6e8); }
+.tono4 .frente { background: linear-gradient(145deg, #22c55e, #0e9f6e); }
+.tono5 .frente { background: linear-gradient(145deg, #fb923c, #f43f5e); }
+.giro .frente.con-imagen { padding: 0 0 22px; justify-content: flex-start; }
+.giro .frente.con-imagen img { width: 100%; height: 155px; object-fit: cover; border-radius: var(--radio) var(--radio) 0 0; }
+.giro .frente.con-imagen h3, .giro .frente.con-imagen .rol { padding-left: 18px; padding-right: 18px; }
+.estrellas { margin: 0 0 8px; color: #fff1a8 !important; font-size: 1.45rem; letter-spacing: 3px; }
+.galeria > figure { grid-column: span 2; margin: 0; align-self: stretch; }
+.galeria > figure img { width: 100%; height: 100%; min-height: 300px; object-fit: cover; border-radius: var(--radio); box-shadow: var(--sombra); }
+.galeria figcaption { margin-top: 9px; color: #68778a; text-align: center; font-size: .9rem; }
+.galeria > article { min-height: 300px; }
+
+.proceso ol { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; padding: 0; margin: 0; list-style: none; counter-reset: paso; }
+.proceso ol > li { min-height: 250px; counter-increment: paso; }
+.proceso ol > li .frente::before { content: "0" counter(paso); display: grid; place-items: center; width: 54px; height: 54px; margin-bottom: 14px; color: #fff; background: rgba(255,255,255,.2); border: 1px solid rgba(255,255,255,.55); border-radius: 50%; font-size: 1.25rem; font-weight: 850; }
+.proceso ol h3 { margin: 0; color: #fff; font-size: 1.35rem; }
+.proceso ol .dorso { align-items: center; text-align: center; }
+
+.envoltura-tabla { margin: 0; overflow-x: auto; border-radius: var(--radio); background: #fff; box-shadow: var(--sombra); }
+table { width: 100%; border-collapse: collapse; min-width: 650px; }
+caption { padding: 18px; color: var(--azul); font-weight: 800; text-align: left; }
+th, td { padding: 16px 18px; border-bottom: 1px solid #e7edf4; text-align: left; }
+thead th { color: #fff; background: var(--azul); font-size: .9rem; letter-spacing: .3px; }
+tbody tr:nth-child(even) { background: #f5f9fc; }
+tbody tr:hover { background: #eaf8f8; }
+tbody th { color: var(--azul); }
+.alerta { color: #087f5b; font-weight: 800; }
+
+.caja-contacto { padding: 28px; border: 1px solid rgba(255,255,255,.2); border-radius: var(--radio); background: #fff; box-shadow: 0 18px 40px rgba(0,0,0,.12); }
+.caja-contacto h3 { margin-top: 0; color: var(--azul); font-size: 1.35rem; }
+.caja-contacto ul { padding-left: 20px; }
+.caja-contacto li { margin: 10px 0; overflow-wrap: anywhere; }
+.caja-contacto address { font-style: normal; }
+.contacto .caja-contacto a { font-weight: 650; }
+.contacto { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.contacto > .titulo-seccion { grid-column: 1 / -1; }
+.contacto .caja-contacto { align-self: stretch; }
+
+.pie { padding: 55px clamp(20px, 7vw, 110px) 22px; display: grid; grid-template-columns: 1.1fr .8fr 1fr 1.2fr; gap: 35px; color: #e5f1f8; background: #082d46; }
+.pie h2 { margin: 0 0 14px; color: #fff; font-size: 1.1rem; }
+.pie p { color: #bfd1df; }
+.pie nav ul { display: block; }
+.pie nav li { margin: 7px 0; }
+.pie a { color: #a9f2e9; }
+.pie a:hover { color: #fff; }
+.pie address { font-style: normal; overflow-wrap: anywhere; }
+.pie-datos { padding: 18px; border: 1px solid rgba(255,255,255,.14); border-radius: 16px; background: rgba(255,255,255,.06); }
+.pie-datos dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 12px; margin: 0; }
+.pie-datos dt { color: #a9f2e9; font-weight: 750; }
+.pie-datos dd { margin: 0; overflow-wrap: anywhere; }
+.pie-datos dd img { display: inline-block; vertical-align: middle; object-fit: contain; }
+.legal { grid-column: 1 / -1; padding-top: 18px; margin: 0; border-top: 1px solid rgba(255,255,255,.15); text-align: center; color: #bfd1df; }
+
+@media (max-width: 1050px) {
+  .encabezado { align-items: flex-start; flex-direction: column; gap: 10px; }
+  .menu ul { gap: 4px; }
+  .menu a { padding: 8px 10px; }
+  .nosotros, .servicios, .testimonios, .enlaces { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .proceso ol { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .pie { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .encabezado { position: relative; padding: 16px 20px; }
+  .menu ul { align-items: stretch; }
+  .menu li { flex: 1 1 auto; }
+  .menu a { font-size: .88rem; }
+  .heroe { grid-template-columns: 1fr; min-height: auto; }
+  .heroe figure { max-width: 520px; }
+  .cifras ul { grid-template-columns: repeat(2, 1fr); }
+  .nosotros, .servicios, .galeria, .testimonios, .enlaces, .contacto { grid-template-columns: 1fr; }
+  .galeria > figure { grid-column: auto; }
+  .galeria > figure img { min-height: 220px; }
+  .giro { min-height: 300px; }
+  .proceso ol { grid-template-columns: 1fr; }
+  .proceso ol > li { min-height: 235px; }
+  .contacto > .titulo-seccion { grid-column: auto; }
+  .pie { grid-template-columns: 1fr; }
+  .legal { grid-column: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
+
+
+.cotizacion {
+  padding: 70px clamp(20px, 7vw, 110px);
+  background: linear-gradient(135deg, #eef8fb, #f5f2ff);
+  scroll-margin-top: 82px;
+}
+#formCotizacion {
+  max-width: 850px;
+  margin: auto;
+  padding: clamp(22px, 4vw, 38px);
+  background: #fff;
+  border-radius: 22px;
+  box-shadow: 0 15px 40px rgba(25,35,75,.15);
+}
+#formCotizacion h3 {
+  margin-top: 30px;
+  padding-bottom: 10px;
+  color: #0b3b5c;
+  border-bottom: 2px solid #e5edf5;
+}
+#formCotizacion > label, .producto label {
+  display: block;
+  margin-top: 15px;
+  color: #263445;
+  font-weight: 700;
+}
+#formCotizacion input:not([type="checkbox"]), #formCotizacion select {
+  width: 100%;
+  margin-top: 7px;
+  padding: 12px;
+  color: #263445;
+  background: #fff;
+  border: 1px solid #ccd6e0;
+  border-radius: 9px;
+  font: inherit;
+}
+#formCotizacion input:focus, #formCotizacion select:focus {
+  outline: 2px solid #0e7490;
+  border-color: #0e7490;
+}
+.atributos {
+  margin-top: 20px;
+  padding: 15px;
+  border: 1px solid #e1e9f0;
+  border-radius: 12px;
+}
+.atributos legend { color: #263445; font-weight: 750; }
+.opcion {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 8px 15px 8px 0;
+}
+.opcion input { accent-color: #0e7490; }
+.producto {
+  margin: 20px 0;
+  padding: 22px;
+  background: #f3f7fc;
+  border-left: 5px solid #667eea;
+  border-radius: 15px;
+}
+.producto p { color: #0e7490; font-weight: 700; }
+.error {
+  display: block;
+  min-height: 18px;
+  margin-top: 4px;
+  color: #dc2626;
+  font-size: 13px;
+  font-weight: 700;
+}
+.campo-error {
+  border: 2px solid #dc2626 !important;
+  background: #fff5f5 !important;
+}
+.totalCotizacion {
+  padding: 20px;
+  color: #fff;
+  background: linear-gradient(120deg, #667eea, #764ba2);
+  border-radius: 12px;
+  font-size: 23px;
+  text-align: center;
+}
+.botonesFormulario { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 25px; }
+.cancelar { background: linear-gradient(120deg, #dc2626, #f45b83); }
+#confirmacion {
+  display: none;
+  margin-top: 20px;
+  padding: 18px;
+  color: #166534;
+  background: #dcfce7;
+  border: 1px solid #86efac;
+  border-radius: 12px;
+  font-weight: 700;
+}
+@media (max-width: 700px) {
+  .botonesFormulario { flex-direction: column; }
+  .botonesFormulario .boton { width: 100%; }
+}
+
+  </style>
+</head>
+
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="encabezado">
+    <a class="logo" href="#inicio" aria-label="BrillaSeguro, ir al inicio">Brilla<span>Seguro</span></a>
+    <nav class="menu" aria-label="Menú principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#cotizacion">Cotización</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#enlaces">Enlaces</a></li>
+        <!-- ENLACE A OTRA PÁGINA: cambia "otra-pagina.html" por el archivo o URL a donde quieras ir
+             y cambia el texto "Otra página" por el nombre que quieras mostrar -->
+        <li><a href="otra-pagina.html">Otra página</a></li>
+        <li><a class="cta" href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <section class="heroe" id="inicio" aria-labelledby="titulo-principal">
+      <article>
+        <h1 id="titulo-principal">Limpieza y seguridad profesional para tu negocio u oficina</h1>
+        <p>Mantén tus instalaciones impecables y protegidas. En BrillaSeguro cuidamos tu espacio de trabajo para que tú te concentres en hacer crecer tu empresa.</p>
+        <a class="boton" href="#cotizacion">Solicitar cotización</a>
+        <a class="boton secundario" href="#servicios">Ver servicios</a>
+      </article>
+      <figure>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 480 320'%3E%3Crect width='480' height='320' fill='%23e8f4f8'/%3E%3Crect y='240' width='480' height='80' fill='%23c9dde6'/%3E%3Crect x='40' y='60' width='120' height='150' rx='6' fill='%23ffffff' stroke='%230b3b5c' stroke-width='4'/%3E%3Cpath d='M60 90h80M60 120h80M60 150h80M60 180h50' stroke='%230e7490' stroke-width='6' stroke-linecap='round'/%3E%3Crect x='190' y='160' width='200' height='16' rx='4' fill='%230b3b5c'/%3E%3Crect x='205' y='176' width='12' height='64' fill='%230b3b5c'/%3E%3Crect x='363' y='176' width='12' height='64' fill='%230b3b5c'/%3E%3Crect x='235' y='100' width='110' height='60' rx='6' fill='%230e7490'/%3E%3Ccircle cx='290' cy='130' r='10' fill='%23fbbf24'/%3E%3Cpath d='M400 70l50 18v40c0 34-24 56-50 68-26-12-50-34-50-68V88z' fill='%2316a34a'/%3E%3Cpath d='M378 130l16 16 30-34' fill='none' stroke='%23fff' stroke-width='8' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M70 40l6 12 12 6-12 6-6 12-6-12-12-6 12-6z' fill='%23fbbf24'/%3E%3C/svg%3E" alt="Ilustración de una oficina limpia con escritorio, computadora y un escudo verde con palomita que representa seguridad" width="480" height="320">
+      </figure>
+    </section>
+
+    <!-- ================= CIFRAS DESTACADAS ================= -->
+    <section class="cifras" aria-label="Cifras destacadas de BrillaSeguro">
+      <ul>
+        <li><strong>10+</strong> <span>años de experiencia</span></li>
+        <li><strong>24/7</strong> <span>vigilancia y monitoreo</span></li>
+        <li><strong>100%</strong> <span>personal verificado</span></li>
+        <li><strong>4</strong> <span>servicios integrales</span></li>
+      </ul>
+    </section>
+
+    <!-- =====================================================================
+         TARJETAS REVERSIBLES (CÓMO FUNCIONAN Y CÓMO EDITARLAS)
+         Cada tarjeta tiene dos caras, hechas solo con HTML y CSS (sin JavaScript):
+           <header class="frente"> ... </header>   → lo que se ve al inicio
+           <section class="dorso"> ... </section>  → lo que aparece al pasar el mouse
+         El color de la tarjeta se cambia con la clase: tono1 (morado), tono2 (rosa),
+         tono3 (azul), tono4 (verde) o tono5 (naranja).
+         tabindex="0" permite voltear la tarjeta también con el teclado.
+         ===================================================================== -->
+
+    <!-- ================= EXPLICACIÓN DEL NEGOCIO ================= -->
+    <section class="nosotros" id="nosotros" aria-labelledby="titulo-nosotros">
+      <header class="titulo-seccion" data-etiqueta="Conócenos">
+        <h2 id="titulo-nosotros">¿Quiénes somos?</h2>
+        <p>Más de 10 años cuidando empresas en Querétaro. Pasa el mouse sobre cada tarjeta (o tócala) para conocer más.</p>
+      </header>
+
+      <article class="giro tono1" tabindex="0">
+        <header class="frente">
+          <span class="icono" aria-hidden="true">🏢</span>
+          <h3>Un solo proveedor para limpiar y proteger</h3>
+          <p class="rol">Nuestra empresa</p>
+        </header>
+        <section class="dorso">
+          <p><strong>BrillaSeguro</strong> es una empresa queretana especializada en servicios integrales de <strong>limpieza</strong> y <strong>seguridad</strong> para oficinas, comercios, bodegas y corporativos. Nacimos con una idea sencilla: las empresas no deberían contratar a varios proveedores para tener su espacio limpio y resguardado.</p>
+          <p>Nuestro personal está capacitado, uniformado, identificado y supervisado de forma permanente. Utilizamos productos biodegradables y equipos modernos, y diseñamos un plan a la medida de tus horarios, tu giro y tu presupuesto.</p>
+        </section>
+      </article>
+
+      <article class="giro tono2" tabindex="0">
+        <header class="frente">
+          <span class="icono" aria-hidden="true">🎯</span>
+          <h3>Misión y visión</h3>
+          <p class="rol">Hacia dónde vamos</p>
+        </header>
+        <section class="dorso">
+          <p><strong>Misión:</strong> brindar entornos de trabajo limpios, seguros y saludables.</p>
+          <p><strong>Visión:</strong> ser la empresa de servicios empresariales más confiable del Bajío.</p>
+        </section>
+      </article>
+
+      <article class="giro tono3" tabindex="0" aria-label="Ventajas de elegirnos">
+        <header class="frente">
+          <span class="icono" aria-hidden="true">✅</span>
+          <h3>¿Por qué elegirnos?</h3>
+          <p class="rol">Nuestras ventajas</p>
+        </header>
+        <section class="dorso">
+          <ul>
+            <li>Personal con evaluación de confianza y antecedentes verificados</li>
+            <li>Cobertura 24/7 en servicios de seguridad</li>
+            <li>Productos ecológicos y seguros para tu equipo</li>
+            <li>Supervisores en campo y reportes semanales</li>
+            <li>Contratos flexibles, sin plazos forzosos</li>
+            <li>Seguro de responsabilidad civil incluido</li>
+          </ul>
+        </section>
+      </article>
+    </section>
+
+    <!-- ================= SERVICIOS ================= -->
+    <section class="servicios" id="servicios" aria-labelledby="titulo-servicios">
+      <header class="titulo-seccion" data-etiqueta="Lo que hacemos">
+        <h2 id="titulo-servicios">Nuestros servicios</h2>
+        <p>Soluciones completas para que tu negocio funcione sin preocupaciones</p>
+      </header>
+
+      <article class="giro tono3" tabindex="0">
+        <header class="frente con-imagen">
+          <img loading="lazy" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%230e7490'/%3E%3Cpath d='M135 105h130l-14 100H149z' fill='%23ffffff'/%3E%3Cpath d='M150 105c0-34 100-34 100 0' fill='none' stroke='%23ffffff' stroke-width='8'/%3E%3Ccircle cx='170' cy='85' r='10' fill='%23bae6fd'/%3E%3Ccircle cx='215' cy='70' r='14' fill='%23bae6fd'/%3E%3Ccircle cx='250' cy='88' r='8' fill='%23bae6fd'/%3E%3Cpath d='M310 50l7 14 14 7-14 7-7 14-7-14-14-7 14-7z' fill='%23fbbf24'/%3E%3C/svg%3E" alt="Cubeta de limpieza con burbujas de jabón y destellos de brillo" width="400" height="250">
+          <h3>Limpieza de oficinas</h3>
+          <p class="rol">Aseo diario, semanal o por evento para espacios de trabajo.</p>
+        </header>
+        <section class="dorso">
+          <p class="rol">Incluye</p>
+          <ul>
+            <li>Pisos, escritorios y sanitarios</li>
+            <li>Limpieza de vidrios y cristales</li>
+            <li>Reposición de insumos</li>
+          </ul>
+          <a class="boton" href="#contacto">Cotizar</a>
+        </section>
+      </article>
+
+      <article class="giro tono4" tabindex="0">
+        <header class="frente con-imagen">
+          <img loading="lazy" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%2316a34a'/%3E%3Crect x='165' y='60' width='70' height='130' rx='14' fill='%23ffffff'/%3E%3Crect x='180' y='40' width='40' height='30' rx='6' fill='%23ffffff'/%3E%3Cpath d='M200 40V25h40' fill='none' stroke='%23ffffff' stroke-width='10' stroke-linecap='round'/%3E%3Crect x='175' y='100' width='50' height='45' rx='6' fill='%23bbf7d0'/%3E%3Cpath d='M90 90q-20 35 0 70M310 90q20 35 0 70' fill='none' stroke='%23ffffff' stroke-width='8' stroke-linecap='round'/%3E%3C/svg%3E" alt="Botella de desinfectante en aerosol con etiqueta verde" width="400" height="250">
+          <h3>Limpieza profunda y desinfección</h3>
+          <p class="rol">Sanitización con productos certificados y equipo especializado.</p>
+        </header>
+        <section class="dorso">
+          <p class="rol">Incluye</p>
+          <ul>
+            <li>Lavado de alfombras y muebles</li>
+            <li>Pulido y encerado de pisos</li>
+            <li>Control de bacterias y virus</li>
+          </ul>
+          <a class="boton" href="#contacto">Cotizar</a>
+        </section>
+      </article>
+
+      <article class="giro tono1" tabindex="0">
+        <header class="frente con-imagen">
+          <img loading="lazy" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%230b3b5c'/%3E%3Cpath d='M200 35l75 28v55c0 50-35 82-75 100-40-18-75-50-75-100V63z' fill='%23fbbf24'/%3E%3Ccircle cx='200' cy='105' r='20' fill='%230b3b5c'/%3E%3Cpath d='M160 185c0-30 80-30 80 0' fill='%230b3b5c'/%3E%3C/svg%3E" alt="Escudo dorado con la silueta de un guardia de seguridad" width="400" height="250">
+          <h3>Vigilancia y guardias</h3>
+          <p class="rol">Guardias uniformados para accesos, recepciones y rondines.</p>
+        </header>
+        <section class="dorso">
+          <p class="rol">Incluye</p>
+          <ul>
+            <li>Control de acceso y bitácoras</li>
+            <li>Rondines con registro</li>
+            <li>Turnos de 8, 12 o 24 horas</li>
+          </ul>
+          <a class="boton" href="#contacto">Cotizar</a>
+        </section>
+      </article>
+
+      <article class="giro tono2" tabindex="0">
+        <header class="frente con-imagen">
+          <img loading="lazy" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 250'%3E%3Crect width='400' height='250' fill='%23334155'/%3E%3Crect x='110' y='80' width='150' height='70' rx='12' fill='%23ffffff'/%3E%3Ccircle cx='235' cy='115' r='22' fill='%230e7490'/%3E%3Ccircle cx='235' cy='115' r='9' fill='%23fbbf24'/%3E%3Crect x='255' y='100' width='60' height='24' rx='6' fill='%23cbd5e1'/%3E%3Cpath d='M150 150v45h-30' fill='none' stroke='%23ffffff' stroke-width='10' stroke-linecap='round'/%3E%3Ccircle cx='325' cy='60' r='9' fill='%23ef4444'/%3E%3C/svg%3E" alt="Cámara de seguridad de circuito cerrado con luz roja de grabación" width="400" height="250">
+          <h3>Cámaras y alarmas</h3>
+          <p class="rol">Instalación y monitoreo de sistemas de seguridad electrónica.</p>
+        </header>
+        <section class="dorso">
+          <p class="rol">Incluye</p>
+          <ul>
+            <li>Cámaras CCTV con acceso remoto</li>
+            <li>Alarmas con botón de pánico</li>
+            <li>Monitoreo 24/7</li>
+          </ul>
+          <a class="boton" href="#contacto">Cotizar</a>
+        </section>
+      </article>
+    </section>
+
+    <!-- ================= IMAGEN / NUESTRO TRABAJO ================= -->
+    <section class="galeria" id="galeria" aria-labelledby="titulo-galeria">
+      <header class="titulo-seccion" data-etiqueta="Nuestro trabajo">
+        <h2 id="titulo-galeria">Conoce cómo trabajamos</h2>
+        <p>Una imagen vale más que mil palabras</p>
+      </header>
+
+      <!-- =====================  CÓMO INSERTAR UNA IMAGEN  =====================
+           1) Guarda tu foto en la MISMA carpeta que este archivo (ejemplo: equipo.jpg).
+           2) En la etiqueta <img> de abajo cambia src="..." por el nombre de tu archivo:
+                  src="equipo.jpg"
+           3) Cambia alt="..." por una descripción corta de la foto (importante para SEO
+              y para personas que usan lector de pantalla).
+           4) Cambia el texto de <figcaption> (el pie de foto) o bórralo si no lo quieres.
+           La imagen se ajusta sola al espacio, sin importar su tamaño.
+
+           Para agregar OTRA imagen en otra parte de la página, copia esta línea:
+                  <img src="nombre-de-tu-imagen.jpg" alt="Descripción de la imagen" width="800" height="500">
+           (También puedes usar una imagen de internet: src="https://sitio.com/foto.jpg")
+      ======================================================================== -->
+      <figure>
+        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 500'%3E%3Crect width='800' height='500' fill='%23dbeaf2'/%3E%3Crect x='300' y='150' width='200' height='150' rx='14' fill='none' stroke='%230e7490' stroke-width='10'/%3E%3Ccircle cx='360' cy='200' r='16' fill='%230e7490'/%3E%3Cpath d='M310 290L360 230L400 270L430 240L490 290Z' fill='%230e7490'/%3E%3Ctext x='400' y='370' text-anchor='middle' font-family='Arial' font-size='30' fill='%230b3b5c'%3ETu imagen aqu%C3%AD%3C/text%3E%3C/svg%3E" alt="Imagen de ejemplo: aquí va una foto de tu equipo de trabajo" width="800" height="500" loading="lazy">
+        <figcaption>Escribe aquí el pie de foto de tu imagen.</figcaption>
+      </figure>
+
+      <article class="giro tono5" tabindex="0">
+        <header class="frente">
+          <span class="icono" aria-hidden="true">🤝</span>
+          <h3>Compromiso que se nota en cada detalle</h3>
+          <p class="rol">Nuestra forma de trabajar</p>
+        </header>
+        <section class="dorso">
+          <p>Cada instalación que atendemos pasa por una revisión previa y por supervisión continua. Nuestro equipo trabaja con protocolos claros para que tu oficina o negocio luzca impecable y esté siempre protegido.</p>
+          <ul>
+            <li>Uniformes e identificación visible</li>
+            <li>Capacitación constante en seguridad y limpieza</li>
+            <li>Reportes con evidencia fotográfica</li>
+          </ul>
+          <a class="boton" href="#contacto">Hablar con un asesor</a>
+        </section>
+      </article>
+    </section>
+
+    <!-- ================= PROCESO (LISTA ORDENADA) ================= -->
+    <section class="proceso" id="proceso" aria-labelledby="titulo-proceso">
+      <header class="titulo-seccion" data-etiqueta="Paso a paso">
+        <h2 id="titulo-proceso">¿Cómo trabajamos?</h2>
+        <p>Contratar BrillaSeguro es fácil y rápido</p>
+      </header>
+      <ol>
+        <li class="giro tono1" tabindex="0">
+          <header class="frente"><h3>Diagnóstico gratuito</h3></header>
+          <section class="dorso"><p>Visitamos tus instalaciones y detectamos tus necesidades.</p></section>
+        </li>
+        <li class="giro tono2" tabindex="0">
+          <header class="frente"><h3>Propuesta a medida</h3></header>
+          <section class="dorso"><p>Recibes una cotización clara, sin costos ocultos.</p></section>
+        </li>
+        <li class="giro tono3" tabindex="0">
+          <header class="frente"><h3>Inicio del servicio</h3></header>
+          <section class="dorso"><p>Asignamos al personal y comenzamos en la fecha acordada.</p></section>
+        </li>
+        <li class="giro tono4" tabindex="0">
+          <header class="frente"><h3>Supervisión continua</h3></header>
+          <section class="dorso"><p>Revisamos la calidad y te entregamos reportes periódicos.</p></section>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ================= HORARIOS (TABLA) ================= -->
+    <section class="horarios" id="horarios" aria-labelledby="titulo-horarios">
+      <header class="titulo-seccion" data-etiqueta="Disponibilidad">
+        <h2 id="titulo-horarios">Horarios de atención y servicio</h2>
+        <p>Siempre disponibles cuando nos necesitas</p>
+      </header>
+      <figure class="envoltura-tabla">
+        <table>
+          <caption>Disponibilidad por tipo de servicio</caption>
+          <thead>
+            <tr>
+              <th scope="col">Servicio</th>
+              <th scope="col">Días</th>
+              <th scope="col">Horario</th>
+              <th scope="col">Atención</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Oficina y cotizaciones</th>
+              <td>Lunes a viernes</td>
+              <td>8:00 a 18:00 h</td>
+              <td>Presencial y telefónica</td>
+            </tr>
+            <tr>
+              <th scope="row">Oficina y cotizaciones</th>
+              <td>Sábado</td>
+              <td>9:00 a 14:00 h</td>
+              <td>Telefónica y WhatsApp</td>
+            </tr>
+            <tr>
+              <th scope="row">Limpieza de oficinas</th>
+              <td>Lunes a domingo</td>
+              <td>Matutino, vespertino o nocturno</td>
+              <td>Según contrato</td>
+            </tr>
+            <tr>
+              <th scope="row">Vigilancia y guardias</th>
+              <td>Todos los días</td>
+              <td>24 horas</td>
+              <td class="alerta">Cobertura continua</td>
+            </tr>
+            <tr>
+              <th scope="row">Monitoreo de alarmas</th>
+              <td>Todos los días</td>
+              <td>24 horas</td>
+              <td class="alerta">Respuesta inmediata</td>
+            </tr>
+          </tbody>
+        </table>
+      </figure>
+    </section>
+
+    <!-- ================= TESTIMONIOS ================= -->
+    <section class="testimonios" id="testimonios" aria-labelledby="titulo-testimonios">
+      <header class="titulo-seccion" data-etiqueta="Opiniones">
+        <h2 id="titulo-testimonios">Lo que dicen nuestros clientes</h2>
+        <p>La confianza de las empresas es nuestra mejor carta de presentación</p>
+      </header>
+
+      <article class="giro tono1" tabindex="0">
+        <header class="frente">
+          <p class="estrellas" aria-label="Calificación: 5 de 5 estrellas">★★★★★</p>
+          <h3>Laura Méndez</h3>
+          <p class="rol">Gerente administrativa, Despacho Contable Méndez</p>
+        </header>
+        <section class="dorso">
+          <blockquote>
+            <p>Desde que contratamos a BrillaSeguro nuestras oficinas se ven impecables. El personal es puntual y muy respetuoso.</p>
+          </blockquote>
+        </section>
+      </article>
+
+      <article class="giro tono2" tabindex="0">
+        <header class="frente">
+          <p class="estrellas" aria-label="Calificación: 5 de 5 estrellas">★★★★★</p>
+          <h3>Ricardo Hernández</h3>
+          <p class="rol">Director de operaciones, Logística del Bajío</p>
+        </header>
+        <section class="dorso">
+          <blockquote>
+            <p>Los guardias son profesionales y las cámaras nos han dado mucha tranquilidad en la bodega, incluso de noche y en fines de semana.</p>
+          </blockquote>
+        </section>
+      </article>
+
+      <article class="giro tono3" tabindex="0">
+        <header class="frente">
+          <p class="estrellas" aria-label="Calificación: 4 de 5 estrellas">★★★★☆</p>
+          <h3>Sofía Ramírez</h3>
+          <p class="rol">Propietaria, Clínica Dental Sonríe</p>
+        </header>
+        <section class="dorso">
+          <blockquote>
+            <p>Excelente atención. Nos armaron un plan a la medida y el precio fue muy competitivo. Los reportes semanales son un gran plus.</p>
+          </blockquote>
+        </section>
+      </article>
+    </section>
+
+    <!-- ================= ENLACES EXTERNOS (3) ================= -->
+    <section class="enlaces" id="enlaces" aria-labelledby="titulo-enlaces">
+      <header class="titulo-seccion" data-etiqueta="Recomendados">
+        <h2 id="titulo-enlaces">Enlaces de interés</h2>
+        <p>Sitios externos que te pueden ser útiles. Pasa el mouse sobre cada tarjeta (o tócala).</p>
+      </header>
+
+      <!-- ===== CÓMO CAMBIAR LOS 3 ENLACES =====
+           En cada tarjeta (<li>) cambia:
+             - <h3>...</h3>          → el nombre que se verá en la tarjeta
+             - <p>...</p>            → una descripción corta
+             - href="..."            → la dirección completa de la página (empieza con https://)
+           Deja target="_blank" rel="noopener noreferrer" para que abra en pestaña nueva. -->
+      <ul>
+        <li class="giro tono5" tabindex="0">
+          <header class="frente">
+            <span class="icono" aria-hidden="true">🎓</span>
+            <h3>Universidad</h3>
+            <p class="rol">Enlace 1</p>
+          </header>
+          <section class="dorso">
+            <p>Sitio oficial de nuestra institución educativa.</p>
+            <a class="boton" href="https://www.universidaduniq.com" target="_blank" rel="noopener noreferrer">Visitar sitio ↗</a>
+          </section>
+        </li>
+        <li class="giro tono4" tabindex="0">
+          <header class="frente">
+            <span class="icono" aria-hidden="true">🛡️</span>
+            <h3>Seguridad pública</h3>
+            <p class="rol">Enlace 2</p>
+          </header>
+          <section class="dorso">
+            <p>Información y recomendaciones de seguridad ciudadana.</p>
+            <a class="boton" href="https://www.gob.mx/sspc" target="_blank" rel="noopener noreferrer">Visitar sitio ↗</a>
+          </section>
+        </li>
+        <li class="giro tono3" tabindex="0">
+          <header class="frente">
+            <span class="icono" aria-hidden="true">🦺</span>
+            <h3>Protección civil</h3>
+            <p class="rol">Enlace 3</p>
+          </header>
+          <section class="dorso">
+            <p>Guías de prevención de riesgos para negocios y oficinas.</p>
+            <a class="boton" href="https://www.gob.mx/cenapred" target="_blank" rel="noopener noreferrer">Visitar sitio ↗</a>
+          </section>
+        </li>
+      </ul>
+    </section>
+
+
+    <!-- ================= FORMULARIO DE COTIZACIÓN ================= -->
+    <section class="cotizacion" id="cotizacion" aria-labelledby="titulo-cotizacion">
+      <header class="titulo-seccion" data-etiqueta="Solicita tu presupuesto">
+        <h2 id="titulo-cotizacion">Solicitar cotización</h2>
+        <p>Completa tus datos, selecciona los servicios y calcula tu presupuesto.</p>
+      </header>
+
+      <form id="formCotizacion" novalidate>
+        <h3>1. Datos del cliente</h3>
+
+        <label for="nombre">Nombre completo:</label>
+        <input type="text" id="nombre" name="nombre" autocomplete="name"
+               placeholder="Escribe tu nombre">
+        <small class="error" id="errorNombre" aria-live="polite"></small>
+
+        <label for="empresa">Nombre de la empresa (opcional):</label>
+        <input type="text" id="empresa" name="empresa" autocomplete="organization"
+               placeholder="Nombre de tu empresa">
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono" inputmode="numeric"
+               maxlength="10" placeholder="10 dígitos">
+        <small class="error" id="errorTelefono" aria-live="polite"></small>
+
+        <label for="email">Correo electrónico:</label>
+        <input type="email" id="email" name="email" autocomplete="email"
+               placeholder="correo@ejemplo.com">
+        <small class="error" id="errorEmail" aria-live="polite"></small>
+
+        <h3>2. Selección del servicio</h3>
+
+        <label for="tipoServicio">Tipo de servicio:</label>
+        <select id="tipoServicio" name="tipoServicio">
+          <option value="">Selecciona un servicio</option>
+          <option value="Limpieza de oficinas">Limpieza de oficinas</option>
+          <option value="Desinfección">Desinfección</option>
+          <option value="Vigilancia">Vigilancia</option>
+          <option value="Cámaras y alarmas">Cámaras y alarmas</option>
+        </select>
+        <small class="error" id="errorServicio" aria-live="polite"></small>
+
+        <fieldset class="atributos">
+          <legend>Atributos adicionales del servicio:</legend>
+          <label class="opcion"><input type="checkbox" name="atributos" value="Servicio urgente"> Servicio urgente</label>
+          <label class="opcion"><input type="checkbox" name="atributos" value="Servicio nocturno"> Servicio nocturno</label>
+          <label class="opcion"><input type="checkbox" name="atributos" value="Atención fines de semana"> Atención los fines de semana</label>
+          <label class="opcion"><input type="checkbox" name="atributos" value="Material incluido"> Material incluido</label>
+        </fieldset>
+
+        <h3>3. Productos o servicios a cotizar</h3>
+        <p>Debes seleccionar al menos dos productos. Puedes agregar más si lo necesitas.</p>
+
+        <div id="listaProductos">
+          <div class="producto">
+            <label>Producto 1:</label>
+            <select class="productoSelect" aria-label="Producto 1">
+              <option value="">Selecciona un producto</option>
+              <option value="Limpieza general" data-precio="500">Limpieza general — $500</option>
+              <option value="Desinfección" data-precio="800">Desinfección — $800</option>
+              <option value="Vigilancia" data-precio="1200">Vigilancia — $1,200</option>
+              <option value="Instalación de cámaras" data-precio="2500">Instalación de cámaras — $2,500</option>
+            </select>
+            <small class="error errorProducto" aria-live="polite"></small>
+            <label>Cantidad:</label>
+            <input type="number" class="cantidad" min="1" step="1" value="1" aria-label="Cantidad del producto 1">
+            <small class="error errorCantidad" aria-live="polite"></small>
+            <p>Subtotal: <strong class="subtotal">$0.00</strong></p>
+          </div>
+
+          <div class="producto">
+            <label>Producto 2:</label>
+            <select class="productoSelect" aria-label="Producto 2">
+              <option value="">Selecciona un producto</option>
+              <option value="Limpieza general" data-precio="500">Limpieza general — $500</option>
+              <option value="Desinfección" data-precio="800">Desinfección — $800</option>
+              <option value="Vigilancia" data-precio="1200">Vigilancia — $1,200</option>
+              <option value="Instalación de cámaras" data-precio="2500">Instalación de cámaras — $2,500</option>
+            </select>
+            <small class="error errorProducto" aria-live="polite"></small>
+            <label>Cantidad:</label>
+            <input type="number" class="cantidad" min="1" step="1" value="1" aria-label="Cantidad del producto 2">
+            <small class="error errorCantidad" aria-live="polite"></small>
+            <p>Subtotal: <strong class="subtotal">$0.00</strong></p>
+          </div>
+        </div>
+
+        <button type="button" id="agregarProducto" class="boton">+ Agregar otro producto</button>
+
+        <h3>4. Resumen de cotización</h3>
+        <p class="totalCotizacion">Total: <strong id="total" aria-live="polite">$0.00</strong></p>
+        <small class="error" id="errorProductos" aria-live="polite"></small>
+
+        <div class="botonesFormulario">
+          <button type="submit" class="boton">Enviar cotización</button>
+          <button type="button" id="cancelarCotizacion" class="boton cancelar">Cancelar cotización</button>
+        </div>
+
+        <div id="confirmacion" role="status" aria-live="polite" tabindex="-1"></div>
+      </form>
+    </section>
+
+    <!-- ================= CONTACTO (sin tarjetas reversibles) ================= -->
+    <section class="contacto" id="contacto" aria-labelledby="titulo-contacto">
+      <header class="titulo-seccion" data-etiqueta="Hablemos">
+        <h2 id="titulo-contacto">Contáctanos</h2>
+        <p>Cuéntanos qué necesitas y te enviamos una cotización sin compromiso</p>
+      </header>
+
+      <article class="caja-contacto">
+        <h3>Datos de contacto</h3>
+        <address>
+          <ul>
+            <li><strong>Dirección:</strong> Av. Universidad 1500, Col. Centro Sur, Santiago de Querétaro, Qro., C.P. 76090</li>
+            <li><strong>Teléfono:</strong> <a href="tel:+524421234567">442 123 4567</a></li>
+            <li><strong>WhatsApp:</strong> <a href="https://wa.me/524421234567" target="_blank" rel="noopener noreferrer">Escríbenos por WhatsApp</a></li>
+            <li><strong>Correo:</strong> <a href="mailto:contacto@brillaseguro.example">contacto@brillaseguro.example</a></li>
+          </ul>
+        </address>
+      </article>
+
+      <aside class="caja-contacto">
+        <h3>Encuéntranos y síguenos</h3>
+        <ul>
+          <li><a href="https://www.google.com/maps/search/?api=1&amp;query=Santiago+de+Quer%C3%A9taro" target="_blank" rel="noopener noreferrer">📍 Ver ubicación en Google Maps</a></li>
+          <li><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">👍 Facebook de BrillaSeguro</a></li>
+          <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">📷 Instagram de BrillaSeguro</a></li>
+        </ul>
+        <p>Atendemos en Querétaro, Corregidora, El Marqués y San Juan del Río.</p>
+      </aside>
+    </section>
+
+  </main>
+
+  <!-- ================= PIE DE PÁGINA ================= -->
+  <footer class="pie">
+    <section aria-labelledby="pie-empresa">
+      <h2 id="pie-empresa">BrillaSeguro</h2>
+      <p>Limpieza y seguridad para negocios y oficinas.<br>Querétaro, México.</p>
+    </section>
+    <nav aria-label="Enlaces del pie de página">
+      <h2>Navegación</h2>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#enlaces">Enlaces</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <!-- ENLACE A OTRA PÁGINA (pie): cambia el archivo y el texto -->
+        <li><a href="otra-pagina.html">Otra página</a></li>
+      </ul>
+    </nav>
+    <section aria-labelledby="pie-contacto">
+      <h2 id="pie-contacto">Contacto rápido</h2>
+      <address>
+        <a href="tel:+524421234567">442 123 4567</a><br>
+        <a href="mailto:contacto@brillaseguro.example">contacto@brillaseguro.example</a>
+      </address>
+    </section>
+
+    <!-- ===== DATOS PERSONALIZABLES DEL PIE =====
+         Cambia lo que está entre <dd> y </dd>. Para agregar un dato nuevo,
+         copia un par completo <dt>Etiqueta</dt><dd>Valor</dd> y pégalo debajo.
+         Para quitar uno, borra su par <dt> y <dd>. -->
+    <section class="pie-datos" aria-labelledby="pie-datos-titulo">
+      <h2 id="pie-datos-titulo">Datos del proyecto</h2>
+      <dl>
+        <dt>Nombre</dt>
+        <dd>Escribe aquí tu nombre completo</dd>
+
+        <dt>Nombre de la escuela</dt>
+        <!-- IMAGEN (logotipo): guarda tu imagen en la misma carpeta, cambia src="logo-escuela.png"
+             por el nombre de tu archivo y cambia alt="..." por una descripción corta.
+             Si no quieres imagen, borra la etiqueta <img ...> de la línea de abajo. -->
+        <dd>Escribe aquí el nombre de tu escuela <img src="logo-escuela.png" alt="Logotipo de la escuela" width="48" height="48"></dd>
+
+        <dt>Materia</dt>
+        <dd>Escribe aquí la materia</dd>
+
+        <dt>Profesor</dt>
+        <dd>Escribe aquí el nombre del profesor</dd>
+
+        <dt>Grupo</dt>
+        <dd>Escribe aquí tu grupo</dd>
+      </dl>
+    </section>
+
+    <p class="legal"><small>&copy; 2026 BrillaSeguro. Todos los derechos reservados. | <a href="#inicio">Volver arriba ↑</a></small></p>
+  </footer>
+
+<script>
+// JAVASCRIPT DEL SISTEMA DE COTIZACIONES
+document.addEventListener("DOMContentLoaded", function () {
+  const formulario = document.getElementById("formCotizacion");
+  if (!formulario) return;
+
+  const listaProductos = document.getElementById("listaProductos");
+  const total = document.getElementById("total");
+  const moneda = new Intl.NumberFormat("es-MX", {
+    style: "currency",
+    currency: "MXN"
+  });
+
+  function calcularTotal() {
+    let totalGeneral = 0;
+
+    document.querySelectorAll("#listaProductos .producto").forEach(function (producto) {
+      const seleccion = producto.querySelector(".productoSelect");
+      const cantidad = producto.querySelector(".cantidad");
+      const opcion = seleccion.selectedOptions[0];
+      const precio = Number(opcion ? opcion.dataset.precio : 0);
+      const unidades = Number(cantidad.value) || 0;
+      const subtotal = precio * unidades;
+
+      producto.querySelector(".subtotal").textContent = moneda.format(subtotal);
+      totalGeneral += subtotal;
+    });
+
+    total.textContent = moneda.format(totalGeneral);
+    return totalGeneral;
+  }
+
+  function limpiarErrores() {
+    formulario.querySelectorAll(".error").forEach(function (error) {
+      error.textContent = "";
+    });
+    formulario.querySelectorAll(".campo-error").forEach(function (campo) {
+      campo.classList.remove("campo-error");
+    });
+  }
+
+  function marcarError(campo, mensaje, elementoError) {
+    campo.classList.add("campo-error");
+    elementoError.textContent = mensaje;
+  }
+
+  listaProductos.addEventListener("input", calcularTotal);
+  listaProductos.addEventListener("change", calcularTotal);
+
+  document.getElementById("agregarProducto").addEventListener("click", function () {
+    const productos = listaProductos.querySelectorAll(".producto");
+    const nuevo = productos[productos.length - 1].cloneNode(true);
+    const numero = productos.length + 1;
+
+    nuevo.querySelector("label").textContent = "Producto " + numero + ":";
+    nuevo.querySelector(".productoSelect").selectedIndex = 0;
+    nuevo.querySelector(".productoSelect").setAttribute("aria-label", "Producto " + numero);
+    nuevo.querySelector(".cantidad").value = "1";
+    nuevo.querySelector(".cantidad").setAttribute("aria-label", "Cantidad del producto " + numero);
+    nuevo.querySelector(".subtotal").textContent = moneda.format(0);
+    nuevo.querySelectorAll(".error").forEach(function (error) {
+      error.textContent = "";
+    });
+    nuevo.querySelectorAll(".campo-error").forEach(function (campo) {
+      campo.classList.remove("campo-error");
+    });
+
+    const botonEliminar = document.createElement("button");
+    botonEliminar.type = "button";
+    botonEliminar.className = "boton cancelar eliminarProducto";
+    botonEliminar.textContent = "Eliminar producto";
+    nuevo.appendChild(botonEliminar);
+
+    listaProductos.appendChild(nuevo);
+    calcularTotal();
+  });
+
+  listaProductos.addEventListener("click", function (evento) {
+    if (!evento.target.classList.contains("eliminarProducto")) return;
+
+    const productos = listaProductos.querySelectorAll(".producto");
+    if (productos.length <= 2) {
+      document.getElementById("errorProductos").textContent =
+        "La cotización debe contener al menos dos productos.";
+      return;
+    }
+
+    evento.target.closest(".producto").remove();
+
+    listaProductos.querySelectorAll(".producto").forEach(function (producto, indice) {
+      producto.querySelector("label").textContent = "Producto " + (indice + 1) + ":";
+      producto.querySelector(".productoSelect").setAttribute("aria-label", "Producto " + (indice + 1));
+      producto.querySelector(".cantidad").setAttribute("aria-label", "Cantidad del producto " + (indice + 1));
+    });
+
+    document.getElementById("errorProductos").textContent = "";
+    calcularTotal();
+  });
+
+  formulario.addEventListener("submit", function (evento) {
+    evento.preventDefault();
+    limpiarErrores();
+
+    let valido = true;
+    const nombre = document.getElementById("nombre");
+    const telefono = document.getElementById("telefono");
+    const email = document.getElementById("email");
+    const servicio = document.getElementById("tipoServicio");
+
+    if (nombre.value.trim().length < 3) {
+      marcarError(nombre, "Escribe un nombre de al menos 3 caracteres.",
+        document.getElementById("errorNombre"));
+      valido = false;
+    }
+
+    if (!/^\\d{10}$/.test(telefono.value.trim())) {
+      marcarError(telefono, "Ingresa un teléfono de exactamente 10 dígitos.",
+        document.getElementById("errorTelefono"));
+      valido = false;
+    }
+
+    if (!email.value.trim() || !email.validity.valid) {
+      marcarError(email, "Ingresa un correo electrónico válido.",
+        document.getElementById("errorEmail"));
+      valido = false;
+    }
+
+    if (!servicio.value) {
+      marcarError(servicio, "Selecciona un tipo de servicio.",
+        document.getElementById("errorServicio"));
+      valido = false;
+    }
+
+    const productos = listaProductos.querySelectorAll(".producto");
+    if (productos.length < 2) {
+      document.getElementById("errorProductos").textContent =
+        "Debes incluir al menos dos productos.";
+      valido = false;
+    }
+
+    productos.forEach(function (producto) {
+      const seleccion = producto.querySelector(".productoSelect");
+      const cantidad = producto.querySelector(".cantidad");
+      const errorProducto = producto.querySelector(".errorProducto");
+      const errorCantidad = producto.querySelector(".errorCantidad");
+
+      if (!seleccion.value) {
+        marcarError(seleccion, "Selecciona un producto.", errorProducto);
+        valido = false;
+      }
+
+      const numeroCantidad = Number(cantidad.value);
+      if (!cantidad.value || !Number.isInteger(numeroCantidad) || numeroCantidad < 1) {
+        marcarError(cantidad, "Ingresa una cantidad entera de 1 o más.", errorCantidad);
+        valido = false;
+      }
+    });
+
+    if (!valido) {
+      const primerCampoConError = formulario.querySelector(".campo-error");
+      if (primerCampoConError) {
+        primerCampoConError.focus();
+        primerCampoConError.scrollIntoView({ behavior: "smooth", block: "center" });
+      }
+      return;
+    }
+
+    const totalFinal = calcularTotal();
+    const atributosSeleccionados = Array.from(
+      formulario.querySelectorAll('input[name="atributos"]:checked')
+    ).map(function (checkbox) { return checkbox.value; });
+
+    const detalleProductos = Array.from(productos).map(function (producto) {
+      const seleccion = producto.querySelector(".productoSelect");
+      const cantidad = Number(producto.querySelector(".cantidad").value);
+      const precio = Number(seleccion.selectedOptions[0].dataset.precio);
+      return {
+        producto: seleccion.value,
+        cantidad: cantidad,
+        precioUnitario: precio,
+        subtotal: precio * cantidad
+      };
+    });
+
+    const confirmacion = document.getElementById("confirmacion");
+    confirmacion.textContent =
+      "¡Cotización registrada correctamente, " + nombre.value.trim() +
+      "! Total: " + moneda.format(totalFinal) +
+      ". Se incluyeron " + detalleProductos.length +
+      " productos. Esta demostración no envía los datos a un servidor.";
+    confirmacion.style.display = "block";
+    confirmacion.focus();
+    confirmacion.scrollIntoView({ behavior: "smooth", block: "center" });
+
+    // Los datos se muestran en la confirmación; no se envían ni guardan en un servidor.
+    console.log("Datos de la cotización:", {
+      nombre: nombre.value.trim(),
+      empresa: document.getElementById("empresa").value.trim(),
+      telefono: telefono.value.trim(),
+      email: email.value.trim(),
+      servicio: servicio.value,
+      atributos: atributosSeleccionados,
+      productos: detalleProductos,
+      total: totalFinal
+    });
+  });
+
+  document.getElementById("cancelarCotizacion").addEventListener("click", function () {
+    formulario.reset();
+
+    const productos = listaProductos.querySelectorAll(".producto");
+    productos.forEach(function (producto, indice) {
+      if (indice >= 2) producto.remove();
+    });
+
+    listaProductos.querySelectorAll(".producto").forEach(function (producto, indice) {
+      producto.querySelector("label").textContent = "Producto " + (indice + 1) + ":";
+      producto.querySelector(".productoSelect").selectedIndex = 0;
+      producto.querySelector(".cantidad").value = "1";
+      producto.querySelector(".subtotal").textContent = moneda.format(0);
+      producto.querySelectorAll(".error").forEach(function (error) {
+        error.textContent = "";
+      });
+      producto.querySelectorAll(".campo-error").forEach(function (campo) {
+        campo.classList.remove("campo-error");
+      });
+    });
+
+    limpiarErrores();
+    total.textContent = moneda.format(0);
+
+    const confirmacion = document.getElementById("confirmacion");
+    confirmacion.textContent = "";
+    confirmacion.style.display = "none";
+
+    window.location.hash = "inicio";
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+
+  calcularTotal();
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,70 @@
+
+
+
+calculadora.html
+100%
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora básica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <section>
+        <h1>Calculadora básica</h1>
+
+        <label for="num1">Número uno</label>
+        <input type="number" id="num1">
+        <br><br>
+
+        <label for="num2">Número dos</label>
+        <input type="number" id="num2">
+        <br><br>
+
+        <button onclick="suma()">Sumar</button>
+        <button onclick="resta()">Restar</button>
+        <button onclick="multiplica()">Multiplicar</button>
+        <button onclick="divide()">Dividir</button>
+
+        <p id="resultado"></p>
+    </section>
+
+    <script>
+        function obtenerNumeros() {
+            let num1 = Number(document.getElementById("num1").value);
+            let num2 = Number(document.getElementById("num2").value);
+            return [num1, num2];
+        }
+
+        function mostrar(texto) {
+            document.getElementById("resultado").textContent = texto;
+        }
+
+        function suma() {
+            let [num1, num2] = obtenerNumeros();
+            mostrar("La suma es: " + (num1 + num2));
+        }
+
+        function resta() {
+            let [num1, num2] = obtenerNumeros();
+            mostrar("La resta es: " + (num1 - num2));
+        }
+
+        function multiplica() {
+            let [num1, num2] = obtenerNumeros();
+            mostrar("La multiplicación es: " + (num1 * num2));
+        }
+
+        function divide() {
+            let [num1, num2] = obtenerNumeros();
+            if (num2 === 0) {
+                mostrar("No se puede dividir entre cero");
+            } else {
+                mostrar("La división es: " + (num1 / num2));
+            }
+        }
+    </script>
+</body>
+</html>

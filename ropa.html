@@ -1,0 +1,462 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ModaStyle | Tienda de Ropa</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f8f8f8;
+            color: #222;
+        }
+
+        /* ENCABEZADO */
+        header {
+            background: #111;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            color: #e8b4b8;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: #e8b4b8;
+        }
+
+        /* PORTADA */
+        .hero {
+            min-height: 350px;
+            background: linear-gradient(
+                rgba(0,0,0,.4),
+                rgba(0,0,0,.4)
+            ), url("https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1500&q=80");
+
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .hero h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            margin-bottom: 25px;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+        }
+
+        .hero button {
+            background: #e8b4b8;
+            font-weight: bold;
+        }
+
+        /* CATÁLOGO */
+        .catalogo {
+            padding: 50px 8%;
+        }
+
+        .catalogo h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 32px;
+        }
+
+        .filtros {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .filtros button {
+            margin: 5px;
+            border: 1px solid #222;
+            background: white;
+        }
+
+        .filtros button:hover,
+        .filtros button.activo {
+            background: #222;
+            color: white;
+        }
+
+        .productos {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 25px;
+        }
+
+        .producto {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px #ddd;
+            transition: transform .3s;
+        }
+
+        .producto:hover {
+            transform: translateY(-5px);
+        }
+
+        .producto img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .producto-info {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .producto-info h3 {
+            margin-bottom: 10px;
+        }
+
+        .precio {
+            color: #b36b72;
+            font-size: 20px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .producto-info button {
+            width: 100%;
+            background: #222;
+            color: white;
+        }
+
+        .producto-info button:hover {
+            background: #b36b72;
+        }
+
+        /* CARRITO */
+        .carrito {
+            background: #eee;
+            padding: 35px 8%;
+            text-align: center;
+        }
+
+        .carrito h2 {
+            margin-bottom: 15px;
+        }
+
+        #lista-carrito {
+            max-width: 550px;
+            margin: 15px auto;
+        }
+
+        .item-carrito {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            padding: 12px;
+            background: white;
+            margin-bottom: 8px;
+            border-radius: 5px;
+        }
+
+        .item-carrito button {
+            background: #b36b72;
+            color: white;
+            padding: 6px 12px;
+        }
+
+        /* PIE DE PÁGINA */
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            line-height: 1.8;
+        }
+
+        footer p:last-child {
+            color: #e8b4b8;
+        }
+
+        /* DISEÑO RESPONSIVO */
+        @media (max-width: 900px) {
+            .productos {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 0 8px;
+            }
+
+            .hero h2 {
+                font-size: 30px;
+            }
+
+            .productos {
+                grid-template-columns: 1fr;
+            }
+
+            .item-carrito {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ModaStyle</h1>
+
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#catalogo">Ropa</a>
+            <a href="#carrito">Carrito 🛒</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="inicio">
+            <h2>Descubre tu estilo</h2>
+            <p>La moda que combina contigo</p>
+            <button onclick="irCatalogo()">Ver colección</button>
+        </section>
+
+        <section class="catalogo" id="catalogo">
+            <h2>Nuestra colección</h2>
+
+            <nav class="filtros" aria-label="Filtrar productos">
+                <button class="activo"
+                    onclick="filtrarProductos('todos', this)">
+                    Todos
+                </button>
+
+                <button onclick="filtrarProductos('camisas', this)">
+                    Camisas
+                </button>
+
+                <button onclick="filtrarProductos('pantalones', this)">
+                    Pantalones
+                </button>
+
+                <button onclick="filtrarProductos('zapatos', this)">
+                    Zapatos
+                </button>
+            </nav>
+
+            <section class="productos" id="productos"
+                aria-label="Catálogo de ropa">
+            </section>
+        </section>
+
+        <aside class="carrito" id="carrito">
+            <h2>🛒 Mi carrito</h2>
+
+            <section id="lista-carrito">
+                <p>Tu carrito está vacío</p>
+            </section>
+
+            <h3>
+                Total: $<span id="total">0</span> MXN
+            </h3>
+        </aside>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ModaStyle - Todos los derechos reservados</p>
+        <p>Juan Pablo Hernández Franco</p>
+        <p>Asistido por ChatGPT</p>
+    </footer>
+
+    <script>
+        // PRODUCTOS: SOLAMENTE 4
+        const productos = [
+            {
+                id: 1,
+                nombre: "Camisa Casual",
+                categoria: "camisas",
+                precio: 350,
+                imagen: "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 2,
+                nombre: "Playera Básica",
+                categoria: "camisas",
+                precio: 220,
+                imagen: "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 3,
+                nombre: "Pantalón Jeans",
+                categoria: "pantalones",
+                precio: 550,
+                imagen: "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&w=600&q=80"
+            },
+            {
+                id: 4,
+                nombre: "Tenis Urbanos",
+                categoria: "zapatos",
+                precio: 900,
+                imagen: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=600&q=80"
+            }
+        ];
+
+        let carrito = [];
+
+        // MOSTRAR PRODUCTOS
+        function mostrarProductos(lista) {
+            const contenedor = document.getElementById("productos");
+
+            contenedor.innerHTML = "";
+
+            lista.forEach(producto => {
+                const articulo = document.createElement("article");
+
+                articulo.className = "producto";
+
+                articulo.innerHTML = `
+                    <img src="${producto.imagen}"
+                         alt="${producto.nombre}">
+
+                    <section class="producto-info">
+                        <h3>${producto.nombre}</h3>
+
+                        <p class="precio">
+                            $${producto.precio} MXN
+                        </p>
+
+                        <button>
+                            Agregar al carrito
+                        </button>
+                    </section>
+                `;
+
+                articulo.querySelector("button").addEventListener(
+                    "click",
+                    () => agregarCarrito(producto.id)
+                );
+
+                contenedor.appendChild(articulo);
+            });
+        }
+
+        // FILTRAR PRODUCTOS
+        function filtrarProductos(categoria, boton) {
+            document.querySelectorAll(".filtros button")
+                .forEach(btn => btn.classList.remove("activo"));
+
+            boton.classList.add("activo");
+
+            const filtrados = categoria === "todos"
+                ? productos
+                : productos.filter(
+                    producto => producto.categoria === categoria
+                );
+
+            mostrarProductos(filtrados);
+        }
+
+        // AGREGAR AL CARRITO
+        function agregarCarrito(id) {
+            const producto = productos.find(p => p.id === id);
+
+            carrito.push(producto);
+
+            mostrarCarrito();
+        }
+
+        // MOSTRAR CARRITO
+        function mostrarCarrito() {
+            const lista = document.getElementById("lista-carrito");
+            const total = document.getElementById("total");
+
+            lista.innerHTML = "";
+
+            let suma = 0;
+
+            if (carrito.length === 0) {
+                lista.innerHTML = "<p>Tu carrito está vacío</p>";
+            }
+
+            carrito.forEach((producto, index) => {
+                suma += producto.precio;
+
+                const articulo = document.createElement("article");
+
+                articulo.className = "item-carrito";
+
+                articulo.innerHTML = `
+                    <span>${producto.nombre}</span>
+                    <span>$${producto.precio} MXN</span>
+                    <button>Eliminar</button>
+                `;
+
+                articulo.querySelector("button").addEventListener(
+                    "click",
+                    () => eliminarCarrito(index)
+                );
+
+                lista.appendChild(articulo);
+            });
+
+            total.textContent = suma;
+        }
+
+        // ELIMINAR PRODUCTO
+        function eliminarCarrito(index) {
+            carrito.splice(index, 1);
+
+            mostrarCarrito();
+        }
+
+        // IR AL CATÁLOGO
+        function irCatalogo() {
+            document.getElementById("catalogo").scrollIntoView({
+                behavior: "smooth"
+            });
+        }
+
+        // INICIAR PÁGINA
+        mostrarProductos(productos);
+    </script>
+
+</body>
+</html>
